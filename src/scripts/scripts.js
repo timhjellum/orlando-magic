@@ -2,10 +2,12 @@
 	"use strict";
 
 	var items = Array.prototype.slice.call(document.querySelectorAll(".gallery-item"));
+	// each card is a wireframe page (data-frame) or an image (an <img> inside the card)
 	var slides = items.map(function (el) {
-		var img = el.querySelector("svg");
+		var img = el.querySelector(".frame img");
 		return {
-			src: img.getAttribute("src"),
+			frame: el.dataset.frame || "",
+			src: img ? img.getAttribute("src") : "",
 			title: el.querySelector(".cap-title").textContent,
 			desc: el.querySelector(".cap-desc").textContent
 		};
@@ -13,6 +15,8 @@
 
 	var lightbox = document.getElementById("lightbox");
 	var lbImg = document.getElementById("lightbox-img");
+	var lbFrame = document.getElementById("lightbox-wireframe");
+	var lbDialog = lightbox.querySelector(".lightbox-dialog");
 	var lbTitle = document.getElementById("lightbox-title");
 	var lbDesc = document.getElementById("lightbox-desc");
 	var lbCounter = document.getElementById("lightbox-counter");
@@ -25,7 +29,18 @@
 
 	function render() {
 		var slide = slides[currentIndex];
-		lbImg.setAttribute("src", slide.src);
+		lbDialog.classList.toggle("is-frame", !!slide.frame);
+		if (slide.frame) {
+			if (lbFrame.getAttribute("src") !== slide.frame) { lbFrame.setAttribute("src", slide.frame); }
+			lbFrame.title = slide.title;
+			lbFrame.hidden = false;
+			lbImg.hidden = true;
+			lbImg.removeAttribute("src");
+		} else {
+			lbFrame.hidden = true;
+			lbImg.hidden = false;
+			lbImg.setAttribute("src", slide.src);
+		}
 		lbImg.setAttribute("alt", slide.title);
 		lbTitle.textContent = slide.title;
 		lbDesc.textContent = slide.desc;
@@ -46,7 +61,7 @@
 		lightbox.classList.remove("is-open");
 		lightbox.setAttribute("aria-hidden", "true");
 		document.body.style.overflow = "";
-		lbImg.setAttribute("src", "");
+		lbImg.removeAttribute("src");
 		if (lastFocused) { lastFocused.focus(); }
 	}
 
@@ -65,6 +80,15 @@
 
 	lightbox.addEventListener("click", function (e) {
 		if (e.target === lightbox) { closeLightbox(); }
+	});
+
+	// keys pressed while a wireframe has focus are forwarded from inside its frame
+	window.addEventListener("message", function (e) {
+		if (e.origin !== location.origin || !e.data || !e.data.galKey) { return; }
+		if (!lightbox.classList.contains("is-open")) { return; }
+		if (e.data.galKey === "Escape") { closeLightbox(); }
+		else if (e.data.galKey === "ArrowLeft") { step(-1); }
+		else if (e.data.galKey === "ArrowRight") { step(1); }
 	});
 
 	document.addEventListener("keydown", function (e) {

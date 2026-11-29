@@ -137,103 +137,74 @@
             </div>
             <div class="gallery" id="gallery">
 
-                <button type="button" class="gallery-item" data-index="0">
-                    <span class="frame">
-                        <div class="locked">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
-                                <path d="M20.5 10.5H3.5V21.5H20.5V10.5Z" class="lock-body" />
-                                <path d="M12 14.5V17" class="keyhole" />
-                                <path d="M18 10.5V8C18 6.4087 17.3679 4.88258 16.2426 3.75736C15.1174 2.63214 13.5913 2 12 2C10.4087 2 8.88258 2.63214 7.75736 3.75736C6.63214 4.88258 6 6.4087 6 8V10.5" class="shackle-color" />
-                            </svg>
-                        </div><span class="frame-hint">View &rarr;</span>
-                    </span>
-                    <span class="figcaption-wrap">
-                        <span class="cap-title">Home Dashboard</span>
-                        <span class="cap-desc">Recent report activity and player-list updates surfaced for the whole department.</span>
-                    </span>
-                </button>
+                <!-- Wireframes: data-frame is the drawing shown in the lightbox; the thumbnail is the
+                     same file with ?thumb (screen only, no title block). Files are copied to the build
+                     by the ?wireframe imports in src/script.js. With an odd number of cards, add a
+                     placeholder card to keep the grid even. -->
 
-                <button type="button" class="gallery-item" data-index="1">
+                <button type="button" class="gallery-item" data-index="0" data-frame="orlando-magic-wireframe--team-page.html">
                     <span class="frame">
-                        <div class="locked">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
-                                <path d="M20.5 10.5H3.5V21.5H20.5V10.5Z" class="lock-body" />
-                                <path d="M12 14.5V17" class="keyhole" />
-                                <path d="M18 10.5V8C18 6.4087 17.3679 4.88258 16.2426 3.75736C15.1174 2.63214 13.5913 2 12 2C10.4087 2 8.88258 2.63214 7.75736 3.75736C6.63214 4.88258 6 6.4087 6 8V10.5" class="shackle-color" />
-                            </svg>
-                        </div>
+                        <span class="frame-shot"><iframe src="orlando-magic-wireframe--team-page.html?thumb" title="" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
                         <span class="frame-hint">View &rarr;</span>
                     </span>
                     <span class="figcaption-wrap">
-                        <span class="cap-title">Activity Detail</span>
-                        <span class="cap-desc">Expandable rows reveal report type, author, and timestamp without leaving the page.</span>
+                        <span class="cap-title">Team Page</span>
+                        <span class="cap-desc">Roster, bio and measurements for each player, with every report type one click from the profile.</span>
                     </span>
                 </button>
 
-                <button type="button" class="gallery-item" data-index="2">
+                <button type="button" class="gallery-item" data-index="1" data-frame="orlando-magic-wireframe--search-results.html">
                     <span class="frame">
-                        <div class="locked">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
-                                <path d="M20.5 10.5H3.5V21.5H20.5V10.5Z" class="lock-body" />
-                                <path d="M12 14.5V17" class="keyhole" />
-                                <path d="M18 10.5V8C18 6.4087 17.3679 4.88258 16.2426 3.75736C15.1174 2.63214 13.5913 2 12 2C10.4087 2 8.88258 2.63214 7.75736 3.75736C6.63214 4.88258 6 6.4087 6 8V10.5" class="shackle-color" />
-                            </svg>
-                        </div>
+                        <span class="frame-shot"><iframe src="orlando-magic-wireframe--search-results.html?thumb" title="" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
                         <span class="frame-hint">View &rarr;</span>
                     </span>
                     <span class="figcaption-wrap">
-                        <span class="cap-title">Create List</span>
-                        <span class="cap-desc">First step of the list workflow &mdash; name it, set its type and season.</span>
+                        <span class="cap-title">Search Results</span>
+                        <span class="cap-desc">One search across players, contacts and reports, refined by type, submitter and date.</span>
                     </span>
                 </button>
 
-                <button type="button" class="gallery-item" data-index="3">
+                <button type="button" class="gallery-item" data-index="2" data-frame="orlando-magic-wireframe--add-contact.html">
                     <span class="frame">
-
-                        <div class="locked">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
-                                <path d="M20.5 10.5H3.5V21.5H20.5V10.5Z" class="lock-body" />
-                                <path d="M12 14.5V17" class="keyhole" />
-                                <path d="M18 10.5V8C18 6.4087 17.3679 4.88258 16.2426 3.75736C15.1174 2.63214 13.5913 2 12 2C10.4087 2 8.88258 2.63214 7.75736 3.75736C6.63214 4.88258 6 6.4087 6 8V10.5" class="shackle-color" />
-                            </svg>
-                        </div>
+                        <span class="frame-shot"><iframe src="orlando-magic-wireframe--add-contact.html?thumb" title="" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
                         <span class="frame-hint">View &rarr;</span>
                     </span>
                     <span class="figcaption-wrap">
-                        <span class="cap-title">Select Players</span>
-                        <span class="cap-desc">A filterable, alphabetized roster scouts add to a list with a single tap.</span>
+                        <span class="cap-title">Add Contact</span>
+                        <span class="cap-desc">A touch-friendly contact form with repeatable phone, email and address entries.</span>
                     </span>
                 </button>
 
-                <button type="button" class="gallery-item" data-index="4">
+                <button type="button" class="gallery-item" data-index="3" data-frame="orlando-magic-wireframe--media-attachment.html">
                     <span class="frame">
-                        <div class="locked">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
-                                <path d="M20.5 10.5H3.5V21.5H20.5V10.5Z" class="lock-body" />
-                                <path d="M12 14.5V17" class="keyhole" />
-                                <path d="M18 10.5V8C18 6.4087 17.3679 4.88258 16.2426 3.75736C15.1174 2.63214 13.5913 2 12 2C10.4087 2 8.88258 2.63214 7.75736 3.75736C6.63214 4.88258 6 6.4087 6 8V10.5" class="shackle-color" />
-                            </svg>
-                        </div><span class="frame-hint">View &rarr;</span>
+                        <span class="frame-shot"><iframe src="orlando-magic-wireframe--media-attachment.html?thumb" title="" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
+                        <span class="frame-hint">View &rarr;</span>
+                    </span>
+                    <span class="figcaption-wrap">
+                        <span class="cap-title">Media Attachment</span>
+                        <span class="cap-desc">Press articles filed against a player, with source, original date and a negative-coverage flag.</span>
+                    </span>
+                </button>
+
+                <button type="button" class="gallery-item" data-index="4" data-frame="orlando-magic-wireframe--intel-report.html">
+                    <span class="frame">
+                        <span class="frame-shot"><iframe src="orlando-magic-wireframe--intel-report.html?thumb" title="" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
+                        <span class="frame-hint">View &rarr;</span>
+                    </span>
+                    <span class="figcaption-wrap">
+                        <span class="cap-title">Intel Report</span>
+                        <span class="cap-desc">Pick the team, check the intel already filed, flag anything urgent, and save.</span>
+                    </span>
+                </button>
+
+                <button type="button" class="gallery-item" data-index="5" data-frame="orlando-magic-wireframe--column-chooser.html">
+                    <span class="frame">
+                        <span class="frame-shot"><iframe src="orlando-magic-wireframe--column-chooser.html?thumb" title="" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
+                        <span class="frame-hint">View &rarr;</span>
                     </span>
                     <span class="figcaption-wrap">
                         <span class="cap-title">Column Chooser</span>
                         <span class="cap-desc">Toggle-driven control over which stat columns a given list displays.</span>
-                    </span>
-                </button>
-
-                <button type="button" class="gallery-item" data-index="5">
-                    <span class="frame">
-                        <div class="locked">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
-                                <path d="M20.5 10.5H3.5V21.5H20.5V10.5Z" class="lock-body" />
-                                <path d="M12 14.5V17" class="keyhole" />
-                                <path d="M18 10.5V8C18 6.4087 17.3679 4.88258 16.2426 3.75736C15.1174 2.63214 13.5913 2 12 2C10.4087 2 8.88258 2.63214 7.75736 3.75736C6.63214 4.88258 6 6.4087 6 8V10.5" class="shackle-color" />
-                            </svg>
-                        </div><span class="frame-hint">View &rarr;</span>
-                    </span>
-                    <span class="figcaption-wrap">
-                        <span class="cap-title">Journal Report</span>
-                        <span class="cap-desc">Structured intake for sourced articles, with urgent and private flags for sensitive intel.</span>
                     </span>
                 </button>
             </div>
@@ -264,6 +235,7 @@
             <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next screen">&rarr;</button>
             <div class="lightbox-frame">
                 <img id="lightbox-img" src="" alt="" />
+                <iframe id="lightbox-wireframe" title="" hidden></iframe>
             </div>
             <div class="lightbox-meta">
                 <div>
@@ -275,13 +247,13 @@
         </div>
     </div>
     <script type="module" src="./script.js"></script>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GRS0JMB0V6"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0PNFFVC9SB"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
 
-        gtag('config', 'G-GRS0JMB0V6');
+        gtag('config', 'G-0PNFFVC9SB');
     </script>
 </body>
 
