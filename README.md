@@ -1,7 +1,7 @@
-# Orlando Bagic #
+# Orlando Magic #
 [![Netlify Status](https://api.netlify.com/api/v1/badges/fcdfa706-0e41-4711-ad32-54edd0f98759/deploy-status)](https://app.netlify.com/projects/orlando-magic/deploys)
 <br><br><br>
-![Orlando Bagic](images/og-image.jpg)
+![Orlando Magic](images/og-image.jpg)
 <br><br><br>
 <figure>
 <img src="images/apple-touch-icon.png" alt="" />

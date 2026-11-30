@@ -28,3 +28,4 @@ import '../favicon.ico';
 import '../manifest.webmanifest';
 import '../robots.txt';
 import '../sitemap.xml';
+import '../skills.json'; // emitted to dist/ so skills.js can fetch it
