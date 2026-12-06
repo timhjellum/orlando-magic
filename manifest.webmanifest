@@ -16,6 +16,8 @@
       "type": "image/png",
       "sizes": "512x512"
     }
-  ]
-} 
-
+  ],
+  "name": "Orlando Magic Case Study Portfolio",
+  "short_name": "Orlando Magic",
+  "description": "A SharePoint scouting application for the Orlando Magic front office: one tool for prospects, scouting and injury reports, and draft-day player lists."
+}
